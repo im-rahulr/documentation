@@ -30,7 +30,8 @@
           {
             "group": "Development",
             "pages": [
-              "error-logging"
+              "error-logging",
+              "architecture"
             ]
           },
           {
