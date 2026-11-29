@@ -7,7 +7,6 @@
     "light": "#FCFCFC",
     "dark": "#FCFEFF"
   },
-  "favicon": "/favicon.svg",
   "navigation": {
     "tabs": [
       {
@@ -45,10 +44,6 @@
       }
     ]
   },
-  "logo": {
-    "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg"
-  },
   "navbar": {
     "links": [
       {
@@ -83,5 +78,8 @@
   },
   "thumbnails": {
     "preset": "minimal"
+  },
+  "fonts": {
+    "family": "Inter"
   }
 }
