@@ -1,11 +1,11 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "luma",
-  "name": "360 labs",
+  "name": "fable",
   "colors": {
-    "primary": "#FFFFFF",
-    "light": "#FCFCFC",
-    "dark": "#FCFEFF"
+    "primary": "#046386",
+    "light": "#046386",
+    "dark": "#046386"
   },
   "navigation": {
     "tabs": [
