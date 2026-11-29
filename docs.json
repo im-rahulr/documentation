@@ -87,10 +87,6 @@
     },
     "decoration": "grid"
   },
-  "banner": {
-    "content": "Welcome Guys",
-    "dismissible": true
-  },
   "thumbnails": {
     "preset": "minimal"
   }
