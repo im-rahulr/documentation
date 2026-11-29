@@ -3,9 +3,9 @@
   "theme": "luma",
   "name": "fable",
   "colors": {
-    "primary": "#0F91B7",
-    "light": "#046386",
-    "dark": "#046386"
+    "primary": "#A34B27",
+    "light": "#A34B27",
+    "dark": "#A34B27"
   },
   "navigation": {
     "tabs": [
@@ -72,7 +72,7 @@
   "description": "Get Started Documentation",
   "background": {
     "color": {
-      "dark": "#0E0C0D"
+      "dark": "#15120B"
     }
   },
   "thumbnails": {
