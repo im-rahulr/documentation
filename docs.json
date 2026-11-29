@@ -73,13 +73,15 @@
   "background": {
     "color": {
       "dark": "#0E0C0D"
-    },
-    "decoration": "grid"
+    }
   },
   "thumbnails": {
     "preset": "minimal"
   },
   "fonts": {
     "family": "Inter"
+  },
+  "icons": {
+    "library": "fontawesome"
   }
 }
