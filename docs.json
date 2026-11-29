@@ -3,9 +3,9 @@
   "theme": "luma",
   "name": "360 labs",
   "colors": {
-    "primary": "#0066CC",
-    "light": "#0071E3",
-    "dark": "#0071E3"
+    "primary": "#FFFFFF",
+    "light": "#FCFCFC",
+    "dark": "#FCFEFF"
   },
   "favicon": "/favicon.svg",
   "navigation": {
@@ -90,5 +90,8 @@
   "banner": {
     "content": "Welcome Guys",
     "dismissible": true
+  },
+  "thumbnails": {
+    "preset": "minimal"
   }
 }
